@@ -1,0 +1,21 @@
+{
+  "name": "typedoc-custom-theme",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "type": "module",
+  "engines": {
+    "node": ">= 18"
+  },
+  "devDependencies": {
+    "typedoc": "^0.28.0",
+    "typescript": "^5.8.2"
+  },
+  "peerDependencies": {
+    "typedoc": "^0.28.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "predocs": "tsc",
+    "docs": "typedoc src --plugin dist/index.js"
+  }
+}

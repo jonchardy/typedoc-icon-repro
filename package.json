@@ -1,0 +1,13 @@
+{
+  "name": "typedoc-icon-repro",
+  "version": "1.0.0",
+  "description": "Reproduction of custom Typedoc icons not being used",
+  "scripts": {
+    "doc": "npx tsc --p ./typedoc/plugin && npx typedoc --options typedoc/typedoc.mjs"
+  },
+  "author": "Jon Hardy",
+  "dependencies": {
+    "typedoc": "^0.28.14",
+    "typescript": "^5.9.3"
+  }
+}
